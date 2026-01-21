@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Cauã Francisco - Desenvolvedor Full Stack Júnior especializado em Python, C#, SQL e JavaScript. Buscando oportunidades em desenvolvimento web e APIs.">
+    <meta name="keywords" content="desenvolvedor, full stack, júnior, Python, C#, SQL, JavaScript, portfólio">
+    <meta name="author" content="Cauã Francisco de Andrade">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cauã Francisco | Desenvolvedor Full Stack Júnior">
+    <meta property="og:description" content="Desenvolvedor Full Stack Júnior especializado em Python, C#, SQL e JavaScript. Projetos em destaque e portfólio profissional.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Cauã Francisco | Desenvolvedor Full Stack Júnior">
+    <meta property="twitter:description" content="Desenvolvedor Full Stack Júnior especializado em Python, C#, SQL e JavaScript.">
+    
+    <title>Cauã Francisco | Desenvolvedor Full Stack Júnior</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <header class="topo">
+        <div class="container topo-content">
+            <a class="logo" href="#home">Cauã Francisco de Andrade</a>
+            <nav class="nav">
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#tecnologias">Tecnologias</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="status">Buscando vaga júnior/estágio</span>
+                <h1>Olá, eu sou <span class="highlight">Cauã Francisco</span></h1>
+                <h2>Desenvolvedor Back-end Júnior | Python • C# • SQL</h2>
+                <p>
+                    Desenvolvedor formado em ADS, focado em backend e lógica de programação. Desenvolvo sistemas com Python, C#, JavaScript e SQL. Busco oportunidade júnior para aplicar conhecimentos e contribuir com projetos inovadores.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projetos" class="btn-cta">Ver Projetos</a>
+                    <a href="#contato" class="btn-ghost">Entrar em Contato</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section sobre">
+        <div class="container">
+            <h3>Sobre Mim</h3>
+            <p>
+                Formado em Análise e Desenvolvimento de Sistemas com foco em backend e lógica de programação. Desenvolvo sistemas com Python, C#, JavaScript e SQL, implementando CRUD completo, integração com bancos de dados e consumo de APIs REST.
+            </p>
+            <div class="sobre-grid">
+                <div class="info-card">
+                    <h4>🎓 Formação</h4>
+                    <p>Graduado em Análise e Desenvolvimento de Sistemas. Projetos acadêmicos e pessoais em Python, C# e JavaScript.</p>
+                </div>
+                <div class="info-card">
+                    <h4>🎯 Objetivo</h4>
+                    <p>Busco vaga júnior em backend para aplicar conhecimentos, evoluir habilidades e contribuir com projetos inovadores.</p>
+                </div>
+                <div class="info-card">
+                    <h4>💼 Experiência</h4>
+                    <p>Projetos práticos: CRUD completo, integração com banco de dados, consumo de APIs e validação de dados.</p>
+                </div>
+            </div>
+
+            <div class="accordion-container">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span>💡 O que me motiva?</span>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Resolver problemas reais através de código. Ver soluções funcionando e impactando positivamente.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span>🚀 Como trabalho?</span>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Planejo antes de codificar, priorizo código limpo e busco feedback constante.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span>📚 O que estou aprendendo?</span>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Aprimorando backend, banco de dados, APIs REST e lógica de programação. Pratico com projetos pessoais.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="destaques" class="section destaques">
+        <div class="container">
+            <h3>Destaques</h3>
+            <div class="destaques-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-count="4">0</div>
+                    <div class="stat-label">Projetos em Destaque</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="4">0</div>
+                    <div class="stat-label">Linguagens</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="100">0</div>
+                    <div class="stat-label">% Focado</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="section projetos">
+        <div class="container">
+            <h3>Projetos em Destaque</h3>
+            <div class="projetos-grid">
+                <div class="card-projeto">
+                    <h4>Gerenciador de Notas</h4>
+                    <p>
+                        Sistema CRUD completo com Python e SQLite. <b>Implementei:</b> cadastro de alunos, atualização de notas, cálculo automático de médias e persistência em banco de dados.<br>
+                        <b>Stack:</b> Python, SQL
+                    </p>
+                    <a href="https://github.com/Dankai01/gerenciador-notas" target="_blank" class="link-projeto">Ver no GitHub</a>
+                </div>
+                <div class="card-projeto">
+                    <h4>ToDo App</h4>
+                    <p>
+                        CRUD completo em JavaScript vanilla. <b>Implementei:</b> adicionar/editar/remover tarefas, filtros (todas/abertas/concluídas) e persistência com LocalStorage.<br>
+                        <b>Stack:</b> JavaScript, HTML, CSS
+                    </p>
+                    <a href="https://github.com/Dankai01/todo-app" target="_blank" class="link-projeto">Ver no GitHub</a>
+                </div>
+                <div class="card-projeto">
+                    <h4>Calculadora em C#</h4>
+                    <p>
+                        Aplicação desktop em C# com POO. <b>Implementei:</b> classes para operações matemáticas, tratamento de exceções e validação de entradas.<br>
+                        <b>Stack:</b> C#
+                    </p>
+                    <a href="https://github.com/Dankai01/calculadora-csharp" target="_blank" class="link-projeto">Ver no GitHub</a>
+                </div>
+                <div class="card-projeto">
+                    <h4>Buscador de CEP</h4>
+                    <p>
+                        Integração com API ViaCEP. <b>Implementei:</b> consumo de API REST, validação de CEP (8 dígitos), tratamento de erros e exibição dinâmica de dados.<br>
+                        <b>Stack:</b> JavaScript, HTML, CSS, API REST
+                    </p>
+                    <a href="https://github.com/Dankai01/buscador-cep" target="_blank" class="link-projeto">Ver no GitHub</a>
+                </div>
+            </div>
+            <div class="mais-projetos">
+                <a href="https://github.com/Dankai01?tab=repositories" target="_blank">Veja mais projetos no GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologias" class="section tecnologias">
+        <div class="container">
+            <h3>Tecnologias & Habilidades</h3>
+            <p class="stack-principal"><strong>Stack principal:</strong> Python, C#, SQL, JavaScript</p>
+            <ul class="tecnologias-lista">
+                <li><span class="tech-primary">Python</span></li>
+                <li><span class="tech-primary">C#</span></li>
+                <li><span class="tech-primary">SQL</span></li>
+                <li><span class="tech-primary">JavaScript</span></li>
+                <li><span>Java</span></li>
+                <li><span>HTML</span></li>
+                <li><span>CSS</span></li>
+                <li><span>C</span></li>
+                <li><span>C++</span></li>
+                <li><span>PHP</span></li>
+                <li><span>Git</span></li>
+            </ul>
+            <p class="skills-extra">
+                Lógica de Programação &bull; Desenvolvimento Back-end &bull; Banco de Dados &bull; APIs REST &bull; CRUD &bull; Versionamento Git
+            </p>
+        </div>
+    </section>
+
+    <section id="contato" class="section contato">
+        <div class="container">
+            <h3>Contato</h3>
+            <p class="contato-texto">Preencha o formulário abaixo para entrar em contato comigo. Estou aberto a conversas sobre oportunidades e projetos.</p>
+            
+            <form id="contatoForm" class="form-contato">
+                <div class="form-group">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="assunto">Assunto</label>
+                    <input type="text" id="assunto" name="assunto" placeholder="Sobre o que você gostaria de conversar?" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Conte-me mais sobre sua proposta ou projeto..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+
+            <div class="contato-links">
+                <p class="contato-alternativo">Ou entre em contato diretamente:</p>
+                <div class="contato-opcoes">
+                    <a href="https://github.com/Dankai01" target="_blank" class="contato-link">
+                        <img src="https://img.icons8.com/ios-glyphs/30/5773b2/github.png" alt="GitHub" title="GitHub">
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/cau%C3%A3-francisco765575" target="_blank" class="contato-link">
+                        <img src="https://img.icons8.com/ios-filled/30/5773b2/linkedin.png" alt="LinkedIn" title="LinkedIn">
+                        LinkedIn
+                    </a>
+                    <a href="mailto:caua.francisco892@gmail.com" target="_blank" class="contato-link">
+                        <img src="https://img.icons8.com/ios-glyphs/30/5773b2/new-post.png" alt="Email" title="Email">
+                        Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Cauã Francisco — Portfólio Profissional</p>
+        <p class="footer-location">📍 São Paulo - Brasil</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
